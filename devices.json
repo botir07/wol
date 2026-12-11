@@ -1,0 +1,9 @@
+[
+    {
+        "name": "name-pc-or-laptop",
+        "ip": "your-device-ip",
+        "mac": "your-device-mac-address",
+        "broadcast": "your-device-broadcast-address",
+        "port": 9
+    }
+]
